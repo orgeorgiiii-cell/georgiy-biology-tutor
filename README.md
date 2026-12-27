@@ -9,7 +9,8 @@
 Откройте **Settings → Pages** и выберите **Source: GitHub Actions**. Workflow `.github/workflows/pages.yml` публикует сайт при каждом push в ветку `main`.
 
 ## Система записи и управления учениками
-Согласованная архитектура записи, закрытой базы учеников, расписания с подтверждением преподавателя, Telegram-бота и Google Classroom описана в [docs/system-architecture.md](docs/system-architecture.md).
+- [Архитектура системы](docs/system-architecture.md) — роли, доступ, запись, Telegram-бот, расписание и Google Classroom.
+- [Структура закрытой базы](docs/data-model.md) — листы Google Sheets и правила безопасности.
 
 Важно: сам репозиторий публичный. В него нельзя добавлять реальные данные учеников/родителей, токены Telegram, ключи Google или закрытые таблицы.
 
