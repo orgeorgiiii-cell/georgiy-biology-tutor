@@ -50,7 +50,7 @@ const coming=document.getElementById('comingSoon'),comingClose=document.getEleme
 const subjectCards=[...document.querySelectorAll('.subject-card')];
 function openComing(){coming.classList.add('open');coming.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';comingClose.focus()}
 function closeComing(){coming.classList.remove('open');coming.setAttribute('aria-hidden','true');document.body.style.overflow='';}
-subjectCards.forEach(card=>{const activate=()=>{if(card.dataset.active==='true'){document.getElementById('team').scrollIntoView({behavior:'smooth'});return}openComing()};card.addEventListener('click',activate);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate()}})});
+subjectCards.forEach(card=>{const activate=()=>{if(card.dataset.active==='true'){document.getElementById('about').scrollIntoView({behavior:'smooth'});return}openComing()};card.addEventListener('click',activate);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate()}})});
 comingClose.addEventListener('click',closeComing);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&coming.classList.contains('open'))closeComing()});
 menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
